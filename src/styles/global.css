@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; color: #333; }
+
+/* Навигация */
+nav { background: #1a1a1a; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+nav a { color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s; margin-left: 20px; }
+nav a:hover { color: #007bff; }
+
+/* Сетка товаров */
+.container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 30px; }
+
+/* Карточка товара */
+.card { background: white; border-radius: 15px; padding: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); text-align: center; border: 1px solid #eee; }
+.card h3 { margin: 15px 0; font-size: 1.2rem; }
+.card p { color: #007bff; font-weight: bold; font-size: 1.1rem; margin-bottom: 15px; }
+
+/* Кнопки */
+button { background: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; width: 100%; font-weight: 600; transition: 0.3s; }
+button:hover { background: #0056b3; }
+.btn-delete { background: #dc3545; margin-top: 10px; }
+.btn-delete:hover { background: #a71d2a; }
+
+/* Формы */
+.auth-box { max-width: 400px; margin: 80px auto; background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+input { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 8px; outline: none; }
+input:focus { border-color: #007bff; }
